@@ -1,0 +1,324 @@
+{
+  "project": "KINO-97 \u2014 Osaka/Brooklyn 1997 Analog Film & Magnetic-Tape Preservation Lab",
+  "art_direction": "1997 Cinestill 800T & Fuji Superia 400 darkroom palette (#0A0A0D obsidian, #EEEAE0 phosphor cream, #FF4D1A sodium-vapor vermilion, #38BDF8 optical cyan); zero glassmorphism, zero watermarks.",
+  "generated_by": "art-director",
+  "images": [
+    {
+      "file": "media/img/hero-osaka-night.webp",
+      "format": "webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 87446,
+      "usage_slot": "home.hero-loupe",
+      "description": "1997 Osaka midnight rain street from a vintage tram platform with sodium-vapor amber and cyan signage reflections",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/restore-clean.webp",
+      "format": "webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 226786,
+      "usage_slot": "home.restoration-bench.after",
+      "description": "4K wet-gate restored 1997 golden-hour Osaka concrete riverfront embankment with crisp optical detail",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/restore-degraded.webp",
+      "format": "webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 223326,
+      "usage_slot": "home.restoration-bench.before",
+      "description": "Programmatically degraded 1997 Hi8/VHS magnetic-tape counterpart generated directly from restore-clean.webp with 100% spatial luminance alignment (chroma smear, R/B horizontal shift, black lift, scanlines, tracking lines, VHS head-switching band)",
+      "attribution": "Original KINO-97 procedural Python PIL/NumPy Hi8 degradation pass derived from restore-clean.webp",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/reel-01-shimokitazawa.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 191676,
+      "usage_slot": "home.featured-reels / archive.reel-01",
+      "description": "1997 Shimokitazawa narrow rain-slicked Tokyo alley glowing outside a warm tungsten vinyl and tape shop at dusk",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/reel-02-brooklyn-bridge.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 190836,
+      "usage_slot": "home.featured-reels / archive.reel-02",
+      "description": "1996 Brooklyn elevated subway platform bathed in amber sunset halation and analog film grain",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/reel-03-vx1000-bench.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 105796,
+      "usage_slot": "home.manifesto-plates / archive.reel-03",
+      "description": "Overhead darkroom light-table macro of vintage matte-black 1990s camcorder optics, brass loupe, and backlit 35mm contact sheets",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/reel-04-pacific-coast.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 245370,
+      "usage_slot": "home.featured-reels / archive.reel-04",
+      "description": "1995 sun-bleached coastal concrete seawall and golden ocean mist captured with nostalgic Super 8 warmth",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/reel-05-tape-vault.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 102550,
+      "usage_slot": "home.manifesto-plates / archive.reel-05",
+      "description": "Archival shelves of translucent 1990s MiniDV and Hi8 cassette cases lit by darkroom amber safelight and cool rim light",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/reel-06-wetgate-optics.webp",
+      "format": "webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 86694,
+      "usage_slot": "home.manifesto-plates / home.featured-reels / archive.reel-06",
+      "description": "Macro close-up of cinema film strip passing through precision optical glass prism rollers under tungsten backlight",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/zine-01-contact-book.webp",
+      "format": "webp",
+      "width": 1000,
+      "height": 750,
+      "bytes": 88498,
+      "usage_slot": "archive.edition-01",
+      "description": "Open risograph-printed black-and-vermilion contact-sheet zine resting on a darkroom brushed-steel light table",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/zine-02-cassette-kit.webp",
+      "format": "webp",
+      "width": 1000,
+      "height": 750,
+      "bytes": 114178,
+      "usage_slot": "archive.edition-02",
+      "description": "Brushed-aluminum archival mail-in cassette shipping tin with dark foam insert and anti-static sleeve on concrete desk",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/lockscreen-vault.webp",
+      "format": "webp",
+      "width": 1600,
+      "height": 900,
+      "bytes": 55004,
+      "usage_slot": "lockscreen.backdrop",
+      "description": "Atmospheric darkroom illuminated contact-sheet light table backdrop with deep vignette for the KINO-97 archive lock screen",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/img/lockscreen-vault.jpg",
+      "format": "jpeg",
+      "width": 1600,
+      "height": 900,
+      "bytes": 145545,
+      "usage_slot": "squarespace.lockscreen-upload",
+      "description": "Atmospheric darkroom illuminated contact-sheet light table backdrop with deep vignette for the KINO-97 archive lock screen (JPEG copy for native Squarespace Lock Screen upload)",
+      "attribution": "Original KINO-97 bespoke editorial photography (AI-assisted + darkroom tonal post-processing)",
+      "license": "Original (KINO-97 Project)"
+    }
+  ],
+  "audio": [
+    {
+      "file": "media/audio/tape-01-osaka-rain.mp3",
+      "format": "mp3",
+      "duration_seconds": 16.039,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "bitrate_kbps": 128,
+      "seamless_loop": true,
+      "bytes": 257179,
+      "usage_slot": "home.audio-block-01 / archive.audio-01",
+      "description": "16s seamless loop: warm Hi8 tape hiss, Osaka midnight pink-noise rain, filtered Dm9 Rhodes chord, 60Hz camcorder hum",
+      "attribution": "Original KINO-97 procedural DSP synthesis (Python NumPy + FFmpeg)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/audio/tape-02-projector-room.mp3",
+      "format": "mp3",
+      "duration_seconds": 16.039,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "bitrate_kbps": 128,
+      "seamless_loop": true,
+      "bytes": 257183,
+      "usage_slot": "home.audio-block-02 / archive.audio-02",
+      "description": "16s seamless loop: 18fps Super 8 mechanical projector flutter, cozy darkroom tone, warm analog Fmaj9 sine/triangle pad",
+      "attribution": "Original KINO-97 procedural DSP synthesis (Python NumPy + FFmpeg)",
+      "license": "Original (KINO-97 Project)"
+    },
+    {
+      "file": "media/audio/tape-03-brooklyn-dusk.mp3",
+      "format": "mp3",
+      "duration_seconds": 16.039,
+      "sample_rate_hz": 44100,
+      "channels": 2,
+      "bitrate_kbps": 128,
+      "seamless_loop": true,
+      "bytes": 257182,
+      "usage_slot": "archive.audio-03",
+      "description": "16s seamless loop: soft analog cassette wow/flutter, mellow Am9-Fmaj9 lo-fi chord swell, distant Brooklyn dusk city warmth",
+      "attribution": "Original KINO-97 procedural DSP synthesis (Python NumPy + FFmpeg)",
+      "license": "Original (KINO-97 Project)"
+    }
+  ],
+  "fonts": [
+    {
+      "file": "media/fonts/orbitron-variable.woff2",
+      "family": "Orbitron",
+      "weight": "400 900",
+      "format": "woff2",
+      "bytes": 11800,
+      "usage_slot": "display.headings (self-hosted CSS @font-face)",
+      "attribution": "Matt McInerney / The League of Moveable Type (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/orbitron-600.ttf",
+      "family": "Orbitron",
+      "weight": "600",
+      "format": "ttf",
+      "bytes": 17796,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Matt McInerney / The League of Moveable Type (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/orbitron-700.ttf",
+      "family": "Orbitron",
+      "weight": "700",
+      "format": "ttf",
+      "bytes": 17708,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Matt McInerney / The League of Moveable Type (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/orbitron-800.ttf",
+      "family": "Orbitron",
+      "weight": "800",
+      "format": "ttf",
+      "bytes": 17768,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Matt McInerney / The League of Moveable Type (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/kode-mono-variable.woff2",
+      "family": "Kode Mono",
+      "weight": "400 700",
+      "format": "woff2",
+      "bytes": 20632,
+      "usage_slot": "osd.timecodes-and-labels (self-hosted CSS @font-face)",
+      "attribution": "Isa Ozler (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/kode-mono-400.ttf",
+      "family": "Kode Mono",
+      "weight": "400",
+      "format": "ttf",
+      "bytes": 68020,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Isa Ozler (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/kode-mono-500.ttf",
+      "family": "Kode Mono",
+      "weight": "500",
+      "format": "ttf",
+      "bytes": 68104,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Isa Ozler (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/kode-mono-600.ttf",
+      "family": "Kode Mono",
+      "weight": "600",
+      "format": "ttf",
+      "bytes": 68032,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Isa Ozler (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/space-grotesk-variable.woff2",
+      "family": "Space Grotesk",
+      "weight": "300 700",
+      "format": "woff2",
+      "bytes": 22288,
+      "usage_slot": "body.editorial-copy (self-hosted CSS @font-face)",
+      "attribution": "Florian Karsten (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/space-grotesk-400.ttf",
+      "family": "Space Grotesk",
+      "weight": "400",
+      "format": "ttf",
+      "bytes": 69360,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Florian Karsten (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/space-grotesk-500.ttf",
+      "family": "Space Grotesk",
+      "weight": "500",
+      "format": "ttf",
+      "bytes": 69416,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Florian Karsten (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    },
+    {
+      "file": "media/fonts/space-grotesk-700.ttf",
+      "family": "Space Grotesk",
+      "weight": "700",
+      "format": "ttf",
+      "bytes": 69308,
+      "usage_slot": "squarespace.native-font-upload",
+      "attribution": "Florian Karsten (via Google Fonts)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)"
+    }
+  ],
+  "totals": {
+    "image_count": 13,
+    "audio_count": 3,
+    "font_count": 12,
+    "total_image_bytes": 1863705,
+    "total_audio_bytes": 771544,
+    "total_font_bytes": 520232
+  }
+}

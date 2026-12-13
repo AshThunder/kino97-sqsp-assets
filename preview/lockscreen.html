@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" data-kino-mode="darkroom">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vault Access | KINO-97 Lock Screen Preview</title>
+    <meta
+      name="description"
+      content="KINO-97 custom Squarespace 7.1 vault lock screen preview. Enter passcode kino97 to enter the Osaka and Brooklyn analog film preservation lab."
+    />
+    <meta name="theme-color" content="#0A0A0D" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0D'/%3E%3Crect x='5' y='5' width='22' height='22' fill='none' stroke='%23FF4D1A' stroke-width='3'/%3E%3Crect x='11' y='11' width='10' height='10' fill='%23FF4D1A'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400;500;600;700&family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" crossorigin href="./kino97-2Nxj0mFR.css">
+  </head>
+  <body id="collection-kino97-lockscreen" class="sqs-lock-page sqs-seven-one kino-lock-body">
+    <main class="kino-lock-stage" role="main">
+      <div class="kino-lock-backdrop" aria-hidden="true">
+        <img
+          src="media/img/lockscreen-vault.webp"
+          alt=""
+          width="1600"
+          height="900"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="kino-lock-scrim"></div>
+      </div>
+
+      <section class="kino-lock-card" aria-labelledby="lock-title">
+        <span class="kino-reticle kino-reticle--tl" aria-hidden="true"></span>
+        <span class="kino-reticle kino-reticle--tr" aria-hidden="true"></span>
+        <span class="kino-reticle kino-reticle--bl" aria-hidden="true"></span>
+        <span class="kino-reticle kino-reticle--br" aria-hidden="true"></span>
+
+        <div class="kino-lock-header">
+          <div class="kino-lock-brand">
+            <span class="kino-brand-mark" aria-hidden="true"></span>
+            <span class="kino-wordmark">KINO-97</span>
+          </div>
+          <span class="kino-mono-meta kino-tabular">VAULT 14°C / 35% RH</span>
+        </div>
+
+        <h1 id="lock-title" class="kino-lock-title">DARKROOM VAULT ACCESS</h1>
+        <p class="kino-body">
+          Private transfer bench for Osaka and Brooklyn analog film preservation reels. Enter the vault passcode to open the inspection floor.
+        </p>
+
+        <form id="kino-lock-form" class="kino-lock-form" novalidate>
+          <div class="kino-field">
+            <label class="kino-label" for="kino-lock-passcode">Vault Passcode</label>
+            <input
+              id="kino-lock-passcode"
+              class="kino-input kino-lock-input"
+              name="passcode"
+              type="password"
+              autocomplete="off"
+              placeholder="Enter passcode"
+              required
+            />
+            <span class="kino-helper">
+              Challenge preview passcode: <strong class="kino-lock-hint-code">kino97</strong>
+            </span>
+          </div>
+
+          <div class="kino-lock-actions">
+            <button type="submit" class="sqs-button-element--primary">
+              UNLOCK VAULT
+            </button>
+            <a href="index.html" class="sqs-button-element--secondary">
+              RETURN TO LAB
+            </a>
+          </div>
+
+          <div id="kino-lock-error" class="kino-form-status" role="alert" aria-live="assertive"></div>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        var form = document.getElementById('kino-lock-form');
+        var input = document.getElementById('kino-lock-passcode');
+        var status = document.getElementById('kino-lock-error');
+        if (!form || !input || !status) return;
+
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          var value = (input.value || '').trim().toLowerCase();
+          if (value === 'kino97') {
+            status.textContent = 'ACCESS GRANTED. OPENING VIEWFINDER...';
+            status.dataset.state = 'success';
+            window.setTimeout(function () {
+              window.location.href = 'index.html';
+            }, 220);
+          } else {
+            status.textContent = 'INVALID PASSCODE. USE "kino97" TO UNLOCK THE VAULT.';
+            status.dataset.state = 'error';
+            input.focus();
+            input.select();
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

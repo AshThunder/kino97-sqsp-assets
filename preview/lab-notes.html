@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" data-kino-mode="darkroom">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab Notes | KINO-97 Monograph &amp; Squarespace 7.1 Colophon</title>
+    <meta
+      name="description"
+      content="Technical monograph on wet-gate analog preservation, optical specifications, Squarespace 7.1 Finish Layer architecture, and open-source colophon."
+    />
+    <meta name="theme-color" content="#0A0A0D" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0D'/%3E%3Crect x='5' y='5' width='22' height='22' fill='none' stroke='%23FF4D1A' stroke-width='3'/%3E%3Crect x='11' y='11' width='10' height='10' fill='%23FF4D1A'/%3E%3C/svg%3E"
+    />
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          if (params.get('editMode') === '1') {
+            document.documentElement.dataset.kinoEditPreview = '1';
+          }
+          var saved =
+            window.localStorage.getItem('kino97:mode') ||
+            window.localStorage.getItem('kino97-mode');
+          if (saved === 'contact' || saved === 'darkroom') {
+            document.documentElement.dataset.kinoMode = saved;
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400;500;600;700&family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    />
+    <script type="module" crossorigin src="./assets/main-BkqoJMbQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./kino97-2Nxj0mFR.css">
+  </head>
+  <body id="collection-kino97-lab-notes" class="lab-notes-page sqs-seven-one">
+    <script>
+      if (document.documentElement.dataset.kinoEditPreview === '1') {
+        document.body.classList.add('sqs-edit-mode', 'sqs-edit-mode-active');
+      }
+    </script>
+
+    <div id="siteWrapper" class="clearfix site-wrapper">
+      <a class="kino-skip-link" href="#page">Skip to content</a>
+
+      <header
+        id="header"
+        class="header theme-col--primary"
+        data-test="header"
+        data-controller="Header"
+      >
+        <div class="header-announcement-bar-wrapper">
+          <div class="header-inner container--fluid">
+            <div class="header-display-desktop" data-content-field="site-title">
+              <div class="header-title-nav-wrapper">
+                <div class="header-title">
+                  <div class="header-title-text">
+                    <a id="site-title" href="index.html" aria-label="KINO-97 Home">
+                      <span class="kino-brand-mark" aria-hidden="true"></span>
+                      <span class="kino-wordmark">KINO-97</span>
+                    </a>
+                  </div>
+                </div>
+                <div class="header-nav">
+                  <div class="header-nav-wrapper">
+                    <nav class="header-nav-list" aria-label="Primary">
+                      <div class="header-nav-item header-nav-item--collection">
+                        <a href="index.html">HOME</a>
+                      </div>
+                      <div class="header-nav-item header-nav-item--collection">
+                        <a href="archive.html">ARCHIVE</a>
+                      </div>
+                      <div class="header-nav-item header-nav-item--collection header-nav-item--active">
+                        <a href="lab-notes.html" aria-current="page">LAB NOTES</a>
+                      </div>
+                    </nav>
+                  </div>
+                </div>
+              </div>
+              <div class="header-actions header-actions--right">
+                <div data-kino-mount="mode-dock"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="page" class="container" role="main">
+        <article class="sections" id="sections" data-page-sections="kino97-lab-notes">
+          <!-- SECTION 1: EDITORIAL SPREAD MONOGRAPH LEAD -->
+          <section
+            class="page-section kino-section kino-spread-hero"
+            data-section-id="67a97201-spread-lead"
+            data-section-theme="black"
+            data-sqsp-section="fluid-engine"
+            data-kino-chapter="CH.01 MONOGRAPH"
+          >
+            <div class="section-border">
+              <div class="section-background"></div>
+            </div>
+            <div class="content-wrapper">
+              <div class="content">
+                <div class="fluid-engine fe-67a97201">
+                  <div class="fe-block fe-span-1-10">
+                    <div class="sqs-block html-block sqs-block-html">
+                      <div class="sqs-block-content kino-spread-meta-col">
+                        <p class="kino-eyebrow">MONOGRAPH ISSUE 04</p>
+                        <h1 class="kino-page-title">WHY WE REFUSE TO DENOISE THE PAST</h1>
+                        <p class="kino-spread-standfirst">
+                          Magnetic tape and photochemical film carry physical signatures of light, speed, and gravity. Replacing them with synthetic sharpness turns historical documents into plastic.
+                        </p>
+                        <div class="kino-byline">
+                          <span class="kino-mono-meta">KENJI TAKAHASHI / CHIEF OPTICAL ENGINEER</span>
+                          <span class="kino-mono-meta">NAMBA &amp; GREENPOINT BENCHES</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="fe-block fe-span-11-24">
+                    <figure class="kino-spread-plate">
+                      <div class="kino-plate-mat">
+                        <img
+                          src="media/img/reel-03-vx1000-bench.webp"
+                          alt="Darkroom calibration bench with camcorder optics, brass loupe, and backlit contact sheets"
+                          width="1200"
+                          height="900"
+                          fetchpriority="high"
+                          decoding="async"
+                        />
+                      </div>
+                      <figcaption class="kino-mono-meta">
+                        Calibration bench in Namba prior to 10-bit SDI signal lock.
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 2: MAGAZINE SPREAD ESSAY & PULL QUOTE -->
+          <section
+            class="page-section kino-section kino-essay-section"
+            data-section-id="67a97202-spread-essay"
+            data-section-theme="dark"
+            data-sqsp-section="fluid-engine"
+            data-kino-chapter="CH.02 OPTICS"
+          >
+            <div class="section-border">
+              <div class="section-background"></div>
+            </div>
+            <div class="content-wrapper">
+              <div class="content">
+                <div class="fluid-engine fe-67a97202">
+                  <div class="fe-block fe-span-1-13">
+                    <div class="sqs-block html-block sqs-block-html">
+                      <div class="sqs-block-content kino-essay-prose">
+                        <h2>THE PHYSICS OF WET-GATE RECOVERY</h2>
+                        <p>
+                          When a Super 8 reel or Hi8 cassette arrives at KINO-97, the damage is mechanical long before it is digital. Base scratches scatter collimated scanner light, producing jagged black shadows across highlights. Consumer restoration software attempts to paint over those lines by guessing surrounding textures.
+                        </p>
+                        <p>
+                          Our wet-gate transport solves the defect in optics rather than probability. As emulsion glides past the 4K RGB line sensor, a thin film of perchloroethylene matches the refractive index of cellulose triacetate. Light passes straight through surface abrasions without scattering, exposing genuine silver halide grain underneath.
+                        </p>
+
+                        <blockquote class="kino-pull-quote">
+                          <p>
+                            “When you scrub away the grain and handheld drift of a 1997 tape, you erase the witness standing behind the glass.”
+                          </p>
+                          <footer>- Kenji Takahashi, KINO-97 Optical Bench</footer>
+                        </blockquote>
+
+                        <p>
+                          For magnetic formats such as Sony VX1000 MiniDV and Hi8 Metal-Evaporated stock, preservation starts inside a 52°C convection oven. Driving moisture out of degraded binder prevents head-clogging squeal so our time-base corrected broadcast decks can pull a clean line-locked capture on the first pass.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="fe-block fe-span-15-24">
+                    <div class="kino-essay-aside" data-kino-reveal>
+                      <figure class="kino-spread-plate">
+                        <div class="kino-plate-mat">
+                          <img
+                            src="media/img/reel-06-wetgate-optics.webp"
+                            alt="Macro view of film stock gliding across tungsten-lit glass prism rollers"
+                            width="1200"
+                            height="900"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </div>
+                        <figcaption class="kino-mono-meta">
+                          Pinless optical prism roller stage under 3200K tungsten backlight.
+                        </figcaption>
+                      </figure>
+
+                      <figure class="kino-spread-plate">
+                        <div class="kino-plate-mat">
+                          <img
+                            src="media/img/reel-05-tape-vault.webp"
+                            alt="Climate-controlled shelf of 1990s MiniDV and Hi8 cassettes"
+                            width="1200"
+                            height="900"
+                            loading="lazy"
+                            decoding="async"
+                          />
+                        </div>
+                        <figcaption class="kino-mono-meta">
+                          Climate-controlled Brooklyn archive vault held at 14°C and 35% RH.
+                        </figcaption>
+                      </figure>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 3: GROUPED OPTICAL SPECIFICATIONS (2x2 ARCHITECTURAL CARDS) -->
+          <section
+            class="page-section kino-section kino-specs-section"
+            data-section-id="67a97203-optical-specs"
+            data-section-theme="black"
+            data-sqsp-section="fluid-engine"
+            data-kino-chapter="CH.03 LAB SPECS"
+          >
+            <div class="section-border">
+              <div class="section-background"></div>
+            </div>
+            <div class="content-wrapper">
+              <div class="content">
+                <div class="fluid-engine fe-67a97203">
+                  <div class="fe-block fe-span-1-14">
+                    <div class="sqs-block html-block sqs-block-html">
+                      <div class="sqs-block-content kino-section-intro">
+                        <h2 class="kino-section-title">OPTICAL BENCH SPECIFICATIONS</h2>
+                        <p class="kino-body">
+                          Core mechanical and signal tolerances maintained across both Osaka and Brooklyn preservation lines.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="fe-block fe-span-1-24">
+                    <div class="kino-spec-grid">
+                      <article class="kino-spec-card" data-kino-reveal>
+                        <span class="kino-catalog-code">SCAN SENSOR</span>
+                        <p class="kino-spec-value kino-tabular">4K / 16-BIT</p>
+                        <p class="kino-body">
+                          True RGB line-array optical capture with zero Bayer debayering artifacts and linear logarithmic headroom.
+                        </p>
+                      </article>
+
+                      <article class="kino-spec-card" data-kino-reveal>
+                        <span class="kino-catalog-code">BINDER RECOVERY</span>
+                        <p class="kino-spec-value kino-tabular">52°C / 8 HRS</p>
+                        <p class="kino-body">
+                          Controlled dehydration cycle stabilizes sticky-shed Hi8, Video8, and early MiniDV oxide coatings prior to transport.
+                        </p>
+                      </article>
+
+                      <article class="kino-spec-card" data-kino-reveal>
+                        <span class="kino-catalog-code">IMMERSION INDEX</span>
+                        <p class="kino-spec-value kino-tabular">1.505 nD</p>
+                        <p class="kino-body">
+                          Refractive wet-gate bath matches triacetate film base to eliminate surface scratches optically during scanning.
+                        </p>
+                      </article>
+
+                      <article class="kino-spec-card" data-kino-reveal>
+                        <span class="kino-catalog-code">NEURAL SYNTHESIS</span>
+                        <p class="kino-spec-value kino-tabular">0% AI FILL</p>
+                        <p class="kino-body">
+                          Zero generative upscaling, temporal smoothing, or synthetic frame interpolation anywhere in the lab chain.
+                        </p>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 4: SQUARESPACE 7.1 FINISH LAYER & OPEN-SOURCE COLOPHON -->
+          <section
+            id="colophon"
+            class="page-section kino-section kino-colophon-section"
+            data-section-id="67a97204-colophon"
+            data-section-theme="dark"
+            data-sqsp-section="fluid-engine"
+            data-kino-chapter="CH.04 COLOPHON"
+          >
+            <div class="section-border">
+              <div class="section-background"></div>
+            </div>
+            <div class="content-wrapper">
+              <div class="content">
+                <div class="fluid-engine fe-67a97204">
+                  <div class="fe-block fe-span-1-14">
+                    <div class="sqs-block html-block sqs-block-html">
+                      <div class="sqs-block-content kino-section-intro">
+                        <p class="kino-eyebrow">ARCHITECTURE &amp; CREDITS</p>
+                        <h2 class="kino-section-title">SQUARESPACE 7.1 FINISH LAYER COLOPHON</h2>
+                        <p class="kino-body">
+                          KINO-97 uses a Progressive Native Augmentation architecture: real Squarespace 7.1 Fluid Engine sections, Finish Layer features, and semantic data hooks enhanced by a lightweight WebGL2 optical layer that cleanly steps aside inside the Squarespace editor.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Finish Layer Feature Breakdown (2-column structured groups) -->
+                  <div class="fe-block fe-span-1-12">
+                    <div class="kino-colophon-panel">
+                      <h3 class="kino-panel-title">Native Squarespace 7.1 Stack</h3>
+                      <dl class="kino-dl">
+                        <div class="kino-dl-row">
+                          <dt>Fluid Engine &amp; Mobile Overrides</dt>
+                          <dd>24-column desktop grid collapsing cleanly to an 8-column mobile grid with dedicated mobile spacing and 0px horizontal overflow.</dd>
+                        </div>
+                        <div class="kino-dl-row">
+                          <dt>Pinned Blocks &amp; Stacks</dt>
+                          <dd>Native sticky narrative column on the Anti-Smoothing Manifesto paired with framed Stacks-style contact-sheet proof grids.</dd>
+                        </div>
+                        <div class="kino-dl-row">
+                          <dt>Transforms, Highlights &amp; Fonts</dt>
+                          <dd>Tilted archival reel tape sticker, Finish Layer text highlight on editorial prose, and self-hosted SIL OFL variable fonts.</dd>
+                        </div>
+                        <div class="kino-dl-row">
+                          <dt>Native Audio, Marquee &amp; Accordion</dt>
+                          <dd>Real HTML5 Audio Blocks, single Scrolling Block marquee, native disclosure accordions, and custom darkroom Lock Screen.</dd>
+                        </div>
+                      </dl>
+                    </div>
+                  </div>
+
+                  <div class="fe-block fe-span-13-24">
+                    <div class="kino-colophon-panel">
+                      <h3 class="kino-panel-title">Open-Source &amp; Asset Attributions</h3>
+                      <dl class="kino-dl">
+                        <div class="kino-dl-row">
+                          <dt>GSAP 3 + ScrollTrigger</dt>
+                          <dd>Standard GreenSock license. Single unified ticker loop driving scrub progress and reveal timing.</dd>
+                        </div>
+                        <div class="kino-dl-row">
+                          <dt>Lenis Smooth Scroll</dt>
+                          <dd>MIT License (Darkroom Engineering). Inertial desktop scrolling disabled automatically on touch devices, reduced motion, and Squarespace edit mode.</dd>
+                        </div>
+                        <div class="kino-dl-row">
+                          <dt>Orbitron, Kode Mono &amp; Space Grotesk</dt>
+                          <dd>SIL Open Font License 1.1. Self-hosted WOFF2 variable subsets and TTF uploads.</dd>
+                        </div>
+                        <div class="kino-dl-row">
+                          <dt>KINO-97 Stills, Shader &amp; Tape Audio</dt>
+                          <dd>Original project media, custom WebGL2 GLSL optical refraction shader, and original synthesized magnetic tape room loops.</dd>
+                        </div>
+                      </dl>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+      </main>
+
+      <footer id="footer-sections" class="sections" data-footer-sections>
+        <section
+          class="page-section kino-footer-section"
+          data-section-id="67a97999-footer"
+          data-section-theme="black"
+          data-sqsp-section="fluid-engine"
+        >
+          <div class="content-wrapper">
+            <div class="content">
+              <div class="fluid-engine fe-67a97999 kino-footer-grid">
+                <div class="fe-block fe-span-1-8">
+                  <div class="kino-footer-brand">
+                    <span class="kino-wordmark">KINO-97</span>
+                    <p class="kino-footer-copy">
+                      Osaka &amp; Brooklyn analog film and magnetic tape preservation lab. Built with Squarespace 7.1 Fluid Engine and progressive WebGL2 optics.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="fe-block fe-span-9-16">
+                  <nav class="kino-footer-nav" aria-label="Footer">
+                    <a href="index.html">Home</a>
+                    <a href="archive.html">Archive Catalog</a>
+                    <a href="lab-notes.html">Lab Notes &amp; Colophon</a>
+                    <a href="lockscreen.html">Vault Lock Screen Demo</a>
+                  </nav>
+                </div>
+
+                <div class="fe-block fe-span-17-24">
+                  <div class="kino-footer-meta">
+                    <a class="kino-footer-util-link" href="?editMode=1">Preview Squarespace Edit Guard</a>
+                    <span class="kino-mono-meta">DISTORTED LENS × SCROLLYTELLING × FRAMED</span>
+                    <span class="kino-mono-meta">© 1997-2026 KINO-97 LABS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </footer>
+    </div>
+
+  </body>
+</html>
